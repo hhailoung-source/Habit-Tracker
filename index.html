@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HabitFlow</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2>HabitFlow</h2>
+
+        <ul>
+
+            <li class="active">
+                Dashboard
+            </li>
+
+            <li>
+                Analytics
+            </li>
+
+            <li>
+                Streaks
+            </li>
+
+            <li>
+                Settings
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header>
+
+            <div>
+
+                <h1>
+                    Welcome Back
+                </h1>
+
+                <p>
+                    Track your consistency and build stronger habits.
+                </p>
+
+            </div>
+
+            <button onclick="addHabit()">
+                + Add Habit
+            </button>
+
+        </header>
+
+        <!-- STATS -->
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <h3>
+                    Completed Today
+                </h3>
+
+                <span id="completedCount">
+                    0
+                </span>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>
+                    Current Streak
+                </h3>
+
+                <span>
+                    12 Days
+                </span>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>
+                    Success Rate
+                </h3>
+
+                <span id="successRate">
+                    0%
+                </span>
+
+                <div class="progress-container">
+
+                    <div class="progress-bar">
+
+                        <div class="progress-fill" id="progressFill"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- HABITS -->
+        <section class="habit-section">
+
+            <h2>
+                Your Habits
+            </h2>
+
+            <div class="habit-grid" id="habitGrid">
+
+                <!-- HABIT -->
+                <div class="habit-card">
+
+                    <h3>
+                        Morning Workout
+                    </h3>
+
+                    <p>
+                        30 mins daily exercise
+                    </p>
+
+                    <button onclick="completeHabit(this)">
+                        Complete
+                    </button>
+
+                </div>
+
+                <!-- HABIT -->
+                <div class="habit-card">
+
+                    <h3>
+                        Read Books
+                    </h3>
+
+                    <p>
+                        Read 20 pages daily
+                    </p>
+
+                    <button onclick="completeHabit(this)">
+                        Complete
+                    </button>
+
+                </div>
+
+                <!-- HABIT -->
+                <div class="habit-card">
+
+                    <h3>
+                        Drink Water
+                    </h3>
+
+                    <p>
+                        Drink 3 liters daily
+                    </p>
+
+                    <button onclick="completeHabit(this)">
+                        Complete
+                    </button>
+
+                </div>
+
+                <!-- HABIT -->
+                <div class="habit-card">
+
+                    <h3>
+                        Coding Practice
+                    </h3>
+
+                    <p>
+                        Solve 2 coding problems
+                    </p>
+
+                    <button onclick="completeHabit(this)">
+                        Complete
+                    </button>
+
+                </div>
+
+                <!-- HABIT -->
+                <div class="habit-card">
+
+                    <h3>
+                        Meditation
+                    </h3>
+
+                    <p>
+                        15 minutes mindfulness
+                    </p>
+
+                    <button onclick="completeHabit(this)">
+                        Complete
+                    </button>
+
+                </div>
+
+                <!-- HABIT -->
+                <div class="habit-card">
+
+                    <h3>
+                        Healthy Diet
+                    </h3>
+
+                    <p>
+                        Avoid junk food
+                    </p>
+
+                    <button onclick="completeHabit(this)">
+                        Complete
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
